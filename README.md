@@ -176,9 +176,6 @@ Potential improvements for future versions:
 - Social sharing features
 - Offline map support
 
-## License
-
-[Add your license here]
 
 ## Author
 
